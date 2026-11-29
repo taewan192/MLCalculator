@@ -4,14 +4,9 @@
 
 MLCalculator는 Million Lords의 공격력, 도시 업그레이드 비용, 예상 모집량, 상위 비율별 등수를 계산하는 도구입니다. Windows와 Android 앱은 오프라인에서 사용할 수 있습니다. 이 저장소에는 모바일 웹 버전과 기존 Python 원본도 있습니다.
 
-## 다운로드
+## 소스에서 빌드
 
-[최신 GitHub 릴리스](https://github.com/taewan192/MLCalculator/releases/latest)에서 파일을 받을 수 있습니다.
-
-| 플랫폼 | 파일 | 사용 방법 |
-| --- | --- | --- |
-| Windows 1.2.3 | `MLCalculator-1.2.3-Windows.exe` | Windows 10/11 64비트에서 실행합니다. Microsoft Edge WebView2 Runtime이 필요합니다. |
-| Android 1.2.3 | `MLCalculator-1.2.3-release.aab` | Google Play Console에 업로드할 앱 번들입니다. 패키지명은 `com.arcana.mlcalculator`, 버전 코드는 `14`입니다. |
+Windows 실행 파일과 Android 앱 번들은 소스에서 빌드할 수 있습니다. 아래 [Windows 빌드](#windows-빌드)와 [Android 빌드](#android-빌드)의 절차를 참고하세요. 버전별 변경 내용은 [GitHub 릴리스](https://github.com/taewan192/MLCalculator/releases)에서 확인할 수 있습니다.
 
 ## 기능과 사용 방법
 

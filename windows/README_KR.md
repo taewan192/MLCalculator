@@ -1,6 +1,6 @@
 # MLCalculator Windows 1.1.6
 
-MLCalculator-1.1.6-Windows.exe를 실행하세요. Windows 10/11 64비트와 Microsoft Edge WebView2 Runtime이 필요하며 Python 설치는 필요 없습니다.
+아래 빌드 절차로 생성한 `dist/MLCalculator.exe`를 실행하세요. 실행 환경에는 Windows 10/11 64비트와 Microsoft Edge WebView2 Runtime이 필요합니다.
 
 ## 추가 기능
 

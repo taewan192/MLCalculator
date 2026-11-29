@@ -28,7 +28,7 @@ Android 소스 루트에서 gradlew.bat bundleRelease lintRelease를 실행하�
 기존 applicationId와 업로드 서명키를 유지하고, 새 버전마다 versionCode를 증가시키세요.
 
 ## Google Play 제출
-MLCalculator-1.2.3-release.aab를 Play Console의 릴리스 화면에 업로드하세요.
+`bundleRelease`로 생성한 `app/build/outputs/bundle/release/app-release.aab`를 Play Console의 릴리스 화면에 업로드하세요.
 스토어 설명, 스크린샷, 개인정보처리방침, 데이터 보안 및 콘텐츠 등급 응답, 테스트/심사 절차는 Play Console에서 별도로 작성해야 합니다.
 AAB 생성 및 서명 검증은 Google Play 심사 승인과 별개입니다.
 
