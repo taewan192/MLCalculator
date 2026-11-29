@@ -128,7 +128,14 @@ def main():
             fill('percentile', '0')
             window.run_js("document.querySelector('.primary-action').click()")
             time.sleep(0.3)
-            assert js("document.querySelector('[role=alert]')?.textContent") == 'Enter a top percentage greater than 0 and at most 100.'
+            report['inputWarning'] = js("""({
+                message: document.querySelector('[data-slot=alert-dialog-title]')?.textContent,
+                guide: document.querySelector('[data-slot=alert-dialog-description]')?.textContent
+            })""")
+            assert report['inputWarning']['message'] == 'The value entered for Current top percentage (%) is invalid. Please check it again.', report
+            assert report['inputWarning']['guide'] == 'For instructions, see Settings > How to Use the App.', report
+            window.run_js("document.querySelector('[data-slot=alert-dialog-cancel]').click()")
+            time.sleep(0.35)
             window.run_js("document.querySelectorAll('.bottom-nav [role=tab]')[4].click()")
             time.sleep(0.5)
             report['settings'] = js("!!document.querySelector('.language-select') && document.querySelectorAll('.theme-switch [role=tab]').length === 2")

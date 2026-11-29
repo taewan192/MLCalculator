@@ -10,8 +10,8 @@ MLCalculator는 Million Lords의 공격력, 도시 업그레이드 비용, 예�
 
 | 플랫폼 | 파일 | 사용 방법 |
 | --- | --- | --- |
-| Windows 1.2.1 | `MLCalculator-1.2.1-Windows.exe` | Windows 10/11 64비트에서 실행합니다. Microsoft Edge WebView2 Runtime이 필요합니다. |
-| Android 1.2.2 | `MLCalculator-1.2.2-release.aab` | Google Play Console에 업로드할 앱 번들입니다. 패키지명은 `com.arcana.mlcalculator`, 버전 코드는 `13`입니다. |
+| Windows 1.2.3 | `MLCalculator-1.2.3-Windows.exe` | Windows 10/11 64비트에서 실행합니다. Microsoft Edge WebView2 Runtime이 필요합니다. |
+| Android 1.2.3 | `MLCalculator-1.2.3-release.aab` | Google Play Console에 업로드할 앱 번들입니다. 패키지명은 `com.arcana.mlcalculator`, 버전 코드는 `14`입니다. |
 
 ## 기능과 사용 방법
 
@@ -21,6 +21,7 @@ MLCalculator는 Million Lords의 공격력, 도시 업그레이드 비용, 예�
 | [도시 계산기](#도시-계산기) | 목표 레벨까지 드는 골드 또는 보유 골드로 도달할 수 있는 도시 레벨 |
 | [예상 모집](#예상-모집) | 리그, 장비, 레벨을 반영한 모집 배율과 병력 수 |
 | [백분률 계산기](#백분률-계산기) | 상위 100%, 80%, 60%, 50%, 25%, 6%, 1%의 예상 등수 |
+| [입력 오류 경고창](#입력-오류-경고창) | 잘못된 입력칸을 확인하고 바로 돌아가서 수정 |
 | [설정](#설정) | 언어, 화면 테마, 그림이 있는 앱 사용 방법 |
 
 ### 플레이어 스텟
@@ -90,6 +91,18 @@ MLCalculator는 Million Lords의 공격력, 도시 업그레이드 비용, 예�
 | 6% | 240등 |
 | 1% | 40등 |
 
+### 입력 오류 경고창
+
+플레이어 스텟, 도시 계산기, 예상 모집, 백분률 계산기에서 잘못된 입력값으로 계산할 수 없으면 경고창이 뜹니다. 어떤 칸을 확인해야 하는지 보여주고, 그 아래에 앱 사용 방법의 위치를 안내합니다.
+
+예를 들어 도시 계산기에서 현재 레벨과 목표 레벨을 모두 `3`으로 입력하면 이렇게 표시됩니다.
+
+> 목표 도시 레벨에 입력한 값이 잘못됐습니다. 다시 확인해주세요.
+>
+> 기능 사용 안내는 설정 > 앱 사용 방법에서 확인해주세요.
+
+**확인**을 누르면 해당 입력칸으로 돌아갑니다. 입력한 값은 그대로 남으므로 잘못된 값만 고친 뒤 다시 계산할 수 있습니다. Windows와 Android에서 동일하게 동작하며, 경고 문구는 앱에서 선택한 언어로 표시됩니다.
+
 ### 설정
 
 - **언어**에서 한국어, 영어, 일본어, 중국어(간체), 힌디어, 필리핀어, 태국어, 베트남어, 러시아어, 인도네시아어(`Bahasa Indonesia`)를 선택할 수 있습니다. 새로 설치했을 때 기본 언어는 영어입니다.
@@ -123,7 +136,7 @@ Windows 10/11 64비트와 Microsoft Edge WebView2 Runtime이 필요합니다.
 설정은 `%LOCALAPPDATA%\MLCalculator` 아래에 저장됩니다.
 Windows 코드 서명 인증서는 적용하지 않았습니다.
 
-Windows 1.2.1 화면은 `windows/frontend/`의 React 원본을 수정하고
+Windows 화면을 수정하려면 `windows/frontend/`의 React 원본을 편집하고
 해당 폴더에서 `pnpm build`를 실행한 뒤 EXE를 다시 빌드합니다.
 
 ## Android 빌드
@@ -139,7 +152,7 @@ cd android
 릴리스 AAB는 로컬 서명키와 `signing.properties`를 준비한 후
 `gradlew.bat bundleRelease`로 빌드합니다. 서명키와 비밀번호는 GitHub에 포함하지 않았습니다.
 기존 Play 앱 업데이트에는 원래 업로드 서명키를 유지해야 합니다.
-패키지명은 `com.arcana.mlcalculator`, 현재 Android 버전은 1.2.2, versionCode는 13입니다.
+패키지명은 `com.arcana.mlcalculator`, 현재 Android 소스 버전은 1.2.3, versionCode는 14입니다.
 
 ## 웹 원본
 

@@ -1,5 +1,8 @@
 {
   "ko": {
+    "warning.invalid": "{fields}에 입력한 값이 잘못됐습니다. 다시 확인해주세요.",
+    "warning.guide": "기능 사용 안내는 설정 > 앱 사용 방법에서 확인해주세요.",
+    "warning.confirm": "확인",
     "skill.toggle": "스킬분할",
     "skill.heading": "장비 + 공격 스킬 + 병력",
     "skill.points": "공격력 스킬 스텟",
@@ -39,6 +42,9 @@
     "guide.percentExample": "250등이 상위 6.25%라면 전체는 약 4,000명입니다. 상위 25%의 마지막 등수는 약 1,000등, 상위 1%는 약 40등입니다."
   },
   "en": {
+    "warning.invalid": "The value entered for {fields} is invalid. Please check it again.",
+    "warning.guide": "For instructions, see Settings > How to Use the App.",
+    "warning.confirm": "OK",
     "skill.toggle": "Skill Split",
     "skill.heading": "Equipment + Attack Skill + Troops",
     "skill.points": "Attack skill points",
@@ -78,6 +84,9 @@
     "guide.percentExample": "Rank 250 at the top 6.25% suggests about 4,000 players. The last rank in the top 25% is about 1,000, and in the top 1% it is about 40."
   },
   "ja": {
+    "warning.invalid": "{fields}の入力値が正しくありません。入力し直してください。",
+    "warning.guide": "使い方は「設定」>「アプリの使い方」をご確認ください。",
+    "warning.confirm": "確認",
     "skill.toggle": "スキル振り分け",
     "skill.heading": "装備 + 攻撃スキル + 部隊",
     "skill.points": "攻撃スキルポイント",
@@ -117,6 +126,9 @@
     "guide.percentExample": "250位が上位6.25%なら、総人数は約4,000人です。上位25%の境界は約1,000位、上位1%の境界は約40位です。"
   },
   "zh": {
+    "warning.invalid": "{fields}的输入值有误，请重新检查。",
+    "warning.guide": "请在「设置」>「应用使用指南」中查看使用说明。",
+    "warning.confirm": "确定",
     "skill.toggle": "技能分配",
     "skill.heading": "装备 + 攻击技能 + 部队",
     "skill.points": "攻击技能点数",
@@ -156,6 +168,9 @@
     "guide.percentExample": "第250名位于前6.25%时，总人数约为4,000。前25%的界线约为第1,000名，前1%的界线约为第40名。"
   },
   "hi": {
+    "warning.invalid": "{fields} के लिए दर्ज किया गया मान अमान्य है। कृपया फिर से जाँचें।",
+    "warning.guide": "निर्देशों के लिए सेटिंग्स > ऐप कैसे इस्तेमाल करें देखें।",
+    "warning.confirm": "ठीक है",
     "skill.toggle": "स्किल पॉइंट बाँटें",
     "skill.heading": "उपकरण + हमला स्किल + सैनिक",
     "skill.points": "हमला स्किल पॉइंट",
@@ -195,6 +210,9 @@
     "guide.percentExample": "शीर्ष 6.25% में रैंक 250 होने पर लगभग 4,000 खिलाड़ी हैं। शीर्ष 25% की अंतिम रैंक करीब 1,000 और शीर्ष 1% की करीब 40 है।"
   },
   "fil": {
+    "warning.invalid": "Hindi wasto ang inilagay na halaga para sa {fields}. Pakisuri muli.",
+    "warning.guide": "Para sa gabay, pumunta sa Mga Setting > Paano Gamitin ang App.",
+    "warning.confirm": "OK",
     "skill.toggle": "Hati ng Skill Points",
     "skill.heading": "Kagamitan + Attack Skill + Hukbo",
     "skill.points": "Mga puntos sa attack skill",
@@ -234,6 +252,9 @@
     "guide.percentExample": "Kung nasa ranggo 250 ka sa nangungunang 6.25%, may humigit-kumulang 4,000 manlalaro. Nasa ranggo 1,000 ang hangganan ng nangungunang 25%, at nasa ranggo 40 ang sa 1%."
   },
   "th": {
+    "warning.invalid": "ค่าที่กรอกในช่อง {fields} ไม่ถูกต้อง โปรดตรวจสอบอีกครั้ง",
+    "warning.guide": "ดูคำแนะนำได้ที่ การตั้งค่า > วิธีใช้แอป",
+    "warning.confirm": "ตกลง",
     "skill.toggle": "แบ่งแต้มสกิล",
     "skill.heading": "อุปกรณ์ + สกิลโจมตี + กองทัพ",
     "skill.points": "แต้มสกิลโจมตี",
@@ -273,6 +294,9 @@
     "guide.percentExample": "อันดับ 250 ในกลุ่มบน 6.25% เท่ากับผู้เล่นประมาณ 4,000 คน อันดับสุดท้ายของกลุ่มบน 25% คือประมาณ 1,000 และของกลุ่มบน 1% คือประมาณ 40"
   },
   "vi": {
+    "warning.invalid": "Giá trị đã nhập cho {fields} không hợp lệ. Vui lòng kiểm tra lại.",
+    "warning.guide": "Xem hướng dẫn tại Cài đặt > Cách sử dụng ứng dụng.",
+    "warning.confirm": "Đồng ý",
     "skill.toggle": "Chia điểm kỹ năng",
     "skill.heading": "Trang bị + Kỹ năng tấn công + Quân",
     "skill.points": "Điểm kỹ năng tấn công",
@@ -312,6 +336,9 @@
     "guide.percentExample": "Hạng 250 ở top 6,25% tương ứng khoảng 4.000 người chơi. Hạng cuối của top 25% khoảng 1.000, còn hạng cuối của top 1% khoảng 40."
   },
   "ru": {
+    "warning.invalid": "Недопустимое значение в поле «{fields}». Проверьте его ещё раз.",
+    "warning.guide": "Инструкции доступны в разделе «Настройки» > «Как пользоваться приложением».",
+    "warning.confirm": "OK",
     "skill.toggle": "Распределение очков навыков",
     "skill.heading": "Снаряжение + навык атаки + войска",
     "skill.points": "Очки навыка атаки",
@@ -351,6 +378,9 @@
     "guide.percentExample": "250-е место в топе 6,25% соответствует примерно 4 000 игроков. Граница топа 25% — около 1 000-го места, а топа 1% — около 40-го."
   },
   "id": {
+    "warning.invalid": "Nilai yang dimasukkan untuk {fields} tidak valid. Silakan periksa kembali.",
+    "warning.guide": "Lihat petunjuk di Pengaturan > Cara Menggunakan Aplikasi.",
+    "warning.confirm": "OK",
     "skill.toggle": "Pembagian Poin Skill",
     "skill.heading": "Perlengkapan + Skill Serangan + Pasukan",
     "skill.points": "Poin skill serangan",
