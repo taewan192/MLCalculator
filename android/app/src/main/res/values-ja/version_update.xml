@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">新しいバージョンが公開されました</string>
+    <string name="update_required">アップデートが必要です</string>
+    <string name="update_required_message">計算機を使うには Google Play でアプリを更新してください。</string>
+    <string name="update_unavailable">バージョンを確認できませんでした</string>
+    <string name="update_connect_to_retry">インターネット接続を確認して再試行してください。</string>
+    <string name="update_open_store">更新</string>
+    <string name="update_later">後で</string>
+    <string name="update_retry">再試行</string>
+    <string name="update_exit">アプリを閉じる</string>
+    <string name="update_no_store">Google Play を開けませんでした</string>
+</resources>

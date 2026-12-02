@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">May bagong bersyon na</string>
+    <string name="update_required">Kailangang mag-update</string>
+    <string name="update_required_message">I-update ang app sa Google Play para magamit ang mga calculator.</string>
+    <string name="update_unavailable">Hindi masuri ang bersyon ng app</string>
+    <string name="update_connect_to_retry">Suriin ang koneksyon sa internet at subukang muli para buksan ang mga calculator.</string>
+    <string name="update_open_store">Mag-update</string>
+    <string name="update_later">Mamaya</string>
+    <string name="update_retry">Subukang muli</string>
+    <string name="update_exit">Isara ang app</string>
+    <string name="update_no_store">Hindi nabuksan ang Google Play</string>
+</resources>

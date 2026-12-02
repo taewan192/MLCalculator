@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">Đã có phiên bản mới</string>
+    <string name="update_required">Cần cập nhật</string>
+    <string name="update_required_message">Hãy cập nhật ứng dụng trên Google Play để dùng các máy tính.</string>
+    <string name="update_unavailable">Không thể kiểm tra phiên bản ứng dụng</string>
+    <string name="update_connect_to_retry">Kiểm tra kết nối Internet và thử lại để mở các máy tính.</string>
+    <string name="update_open_store">Cập nhật</string>
+    <string name="update_later">Để sau</string>
+    <string name="update_retry">Thử lại</string>
+    <string name="update_exit">Đóng ứng dụng</string>
+    <string name="update_no_store">Không thể mở Google Play</string>
+</resources>

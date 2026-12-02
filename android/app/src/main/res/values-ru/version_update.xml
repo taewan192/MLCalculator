@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">Доступна новая версия</string>
+    <string name="update_required">Требуется обновление</string>
+    <string name="update_required_message">Чтобы пользоваться калькуляторами, обновите приложение в Google Play.</string>
+    <string name="update_unavailable">Не удалось проверить версию приложения</string>
+    <string name="update_connect_to_retry">Проверьте подключение к интернету и повторите попытку, чтобы открыть калькуляторы.</string>
+    <string name="update_open_store">Обновить</string>
+    <string name="update_later">Позже</string>
+    <string name="update_retry">Повторить</string>
+    <string name="update_exit">Закрыть приложение</string>
+    <string name="update_no_store">Не удалось открыть Google Play</string>
+</resources>

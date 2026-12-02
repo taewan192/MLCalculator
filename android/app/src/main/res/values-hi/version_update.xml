@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">एक नया संस्करण उपलब्ध है</string>
+    <string name="update_required">अपडेट ज़रूरी है</string>
+    <string name="update_required_message">कैलकुलेटर का उपयोग करने के लिए Google Play से ऐप अपडेट करें।</string>
+    <string name="update_unavailable">ऐप का संस्करण जाँचा नहीं जा सका</string>
+    <string name="update_connect_to_retry">कैलकुलेटर खोलने के लिए इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</string>
+    <string name="update_open_store">अपडेट करें</string>
+    <string name="update_later">बाद में</string>
+    <string name="update_retry">फिर कोशिश करें</string>
+    <string name="update_exit">ऐप बंद करें</string>
+    <string name="update_no_store">Google Play नहीं खुल सका</string>
+</resources>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">Versi baru tersedia</string>
+    <string name="update_required">Pembaruan diperlukan</string>
+    <string name="update_required_message">Perbarui aplikasi di Google Play untuk menggunakan kalkulator.</string>
+    <string name="update_unavailable">Versi aplikasi tidak dapat diperiksa</string>
+    <string name="update_connect_to_retry">Periksa koneksi internet dan coba lagi untuk membuka kalkulator.</string>
+    <string name="update_open_store">Perbarui</string>
+    <string name="update_later">Nanti</string>
+    <string name="update_retry">Coba lagi</string>
+    <string name="update_exit">Tutup aplikasi</string>
+    <string name="update_no_store">Google Play tidak dapat dibuka</string>
+</resources>

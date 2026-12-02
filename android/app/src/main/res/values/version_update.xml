@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">A new version is available</string>
+    <string name="update_required">Update required</string>
+    <string name="update_required_message">Update in Google Play to use the calculators.</string>
+    <string name="update_unavailable">Could not check the app version</string>
+    <string name="update_connect_to_retry">Check your internet connection and try again to open the calculators.</string>
+    <string name="update_open_store">Update</string>
+    <string name="update_later">Later</string>
+    <string name="update_retry">Try again</string>
+    <string name="update_exit">Close app</string>
+    <string name="update_no_store">Could not open Google Play</string>
+</resources>

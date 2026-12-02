@@ -1,0 +1,12 @@
+<resources>
+    <string name="update_available">มีเวอร์ชันใหม่แล้ว</string>
+    <string name="update_required">จำเป็นต้องอัปเดต</string>
+    <string name="update_required_message">อัปเดตแอปใน Google Play เพื่อใช้เครื่องคำนวณ</string>
+    <string name="update_unavailable">ตรวจสอบเวอร์ชันแอปไม่ได้</string>
+    <string name="update_connect_to_retry">ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้งเพื่อเปิดเครื่องคำนวณ</string>
+    <string name="update_open_store">อัปเดต</string>
+    <string name="update_later">ภายหลัง</string>
+    <string name="update_retry">ลองอีกครั้ง</string>
+    <string name="update_exit">ปิดแอป</string>
+    <string name="update_no_store">เปิด Google Play ไม่ได้</string>
+</resources>
